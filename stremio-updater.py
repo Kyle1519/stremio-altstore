@@ -347,8 +347,8 @@ def main() -> int:
                     help="Show changes but do not write the files")
     ap.add_argument("--info-plist", action="store_true",
                     help="Parse Info.plist from discovered IPAs (slower, ~100KB/IPA)")
-    ap.add_argument("--source-url-ios", metavar="URL", help="Update the sourceURL field of stremio-ios.json")
-    ap.add_argument("--source-url-tvos", metavar="URL", help="Update the sourceURL field of stremio-tvos.json")
+    ap.add_argument("--source-url-ios", metavar="URL", help="https://Kyle1519.github.io/stremio-altstore/stremio-ios.json")
+    ap.add_argument("--source-url-tvos", metavar="URL", help="https://Kyle1519.github.io/stremio-altstore/stremio-tvos.json")
     ap.add_argument("--verbose", "-v", action="store_true", help="Verbose logging")
     args = ap.parse_args()
 
