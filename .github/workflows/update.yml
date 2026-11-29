@@ -7,7 +7,7 @@ name: Update Stremio source
 on:
   schedule:
     # Every 6 hours (UTC)
-    - cron: "0 */6 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
   push:
     # main only. This job ends in `git push origin HEAD:main`, so without a
